@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiffany's Cake & Pastries - Custom Order</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">🍰</div>
+                <div>
+                    <h1 class="logo-text">Tiffany's</h1>
+                    <p class="logo-subtitle">Cake & Pastries</p>
+                </div>
+            </div>
+
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="menu.html" class="nav-link">Menu</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="testimonials.html" class="nav-link">Testimonials</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link">Contact Us</a>
+                <a href="custom-order.html" class="nav-link custom-order-btn active">Custom Order</a>
+            </div>
+
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Custom Order Section -->
+    <section class="custom-order-section">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-badge">Create Your Dream Cake</p>
+                <h1 class="section-title">Custom Order</h1>
+                <p class="section-description">
+                    Tell us about your vision, and we'll bring it to life. From birthdays to weddings,
+                    every celebration deserves a masterpiece.
+                </p>
+            </div>
+
+            <div class="order-form-container">
+                <form id="custom-order-form" class="order-form">
+                    <!-- Cake Details -->
+                    <div class="form-section">
+                        <h3 class="form-section-title">Cake Details</h3>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cake-type">Cake Type *</label>
+                                <select id="cake-type" name="cake-type" required>
+                                    <option value="">Select cake type</option>
+                                    <option value="birthday">Birthday Cake</option>
+                                    <option value="wedding">Wedding Cake</option>
+                                    <option value="anniversary">Anniversary Cake</option>
+                                    <option value="graduation">Graduation Cake</option>
+                                    <option value="baby-shower">Baby Shower Cake</option>
+                                    <option value="corporate">Corporate Event</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="cake-size">Cake Size *</label>
+                                <select id="cake-size" name="cake-size" required>
+                                    <option value="">Select size</option>
+                                    <option value="6-inch">6-inch (serves 6-8)</option>
+                                    <option value="8-inch">8-inch (serves 10-12)</option>
+                                    <option value="10-inch">10-inch (serves 15-20)</option>
+                                    <option value="12-inch">12-inch (serves 25-30)</option>
+                                    <option value="14-inch">14-inch (serves 35-40)</option>
+                                    <option value="tiered">Tiered Cake (custom)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="flavor">Flavor *</label>
+                                <select id="flavor" name="flavor" required>
+                                    <option value="">Select flavor</option>
+                                    <option value="vanilla">Vanilla</option>
+                                    <option value="chocolate">Chocolate</option>
+                                    <option value="strawberry">Strawberry</option>
+                                    <option value="red-velvet">Red Velvet</option>
+                                    <option value="carrot">Carrot</option>
+                                    <option value="lemon">Lemon</option>
+                                    <option value="marble">Marble</option>
+                                    <option value="other">Other (specify below)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="filling">Filling</label>
+                                <select id="filling" name="filling">
+                                    <option value="">Select filling</option>
+                                    <option value="buttercream">Buttercream</option>
+                                    <option value="cream-cheese">Cream Cheese</option>
+                                    <option value="ganache">Chocolate Ganache</option>
+                                    <option value="fruit">Fresh Fruit</option>
+                                    <option value="custard">Custard</option>
+                                    <option value="none">None</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="design-description">Design Description *</label>
+                            <textarea id="design-description" name="design-description" rows="4" placeholder="Describe your desired design, colors, theme, decorations, etc." required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="special-instructions">Special Instructions</label>
+                            <textarea id="special-instructions" name="special-instructions" rows="3" placeholder="Any dietary restrictions, allergies, or additional requests"></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Event Details -->
+                    <div class="form-section">
+                        <h3 class="form-section-title">Event Details</h3>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="event-date">Event Date *</label>
+                                <input type="date" id="event-date" name="event-date" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="event-time">Event Time</label>
+                                <input type="time" id="event-time" name="event-time">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="servings">Number of Servings</label>
+                            <input type="number" id="servings" name="servings" min="1" placeholder="Approximate number of guests">
+                        </div>
+                    </div>
+
+                    <!-- Customer Information -->
+                    <div class="form-section">
+                        <h3 class="form-section-title">Customer Information</h3>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="first-name">First Name *</label>
+                                <input type="text" id="first-name" name="first-name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="last-name">Last Name *</label>
+                                <input type="text" id="last-name" name="last-name" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="delivery-method">Delivery Method *</label>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="delivery-method" value="pickup" required>
+                                    <span>Pickup from store</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="delivery-method" value="delivery">
+                                    <span>Delivery</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group" id="delivery-address-group" style="display: none;">
+                            <label for="delivery-address">Delivery Address</label>
+                            <textarea id="delivery-address" name="delivery-address" rows="3" placeholder="Full delivery address"></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Submit -->
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-primary">
+                            Submit Custom Order
+                            <span class="arrow">→</span>
+                        </button>
+                        <p class="form-note">
+                            * Required fields. We'll contact you within 24 hours to confirm details and pricing.
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Brand -->
+                <div class="footer-brand">
+                    <div class="logo-icon">🍰</div>
+                    <div>
+                        <h3>Tiffany's</h3>
+                        <p>Cake & Pastries</p>
+                    </div>
+                    <p class="brand-description">
+                        Crafting sweet memories with love and passion. Every creation is made with the finest ingredients.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><span>📞</span> +1 (555) 123-4567</li>
+                        <li><span>✉️</span> hello@tiffanyscakes.com</li>
+                        <li><span>📍</span> Purok 2, Elisa St. Brgy.6 Diego Liñan, Daet, 4600 Camarines Norte</li>
+                    </ul>
+                </div>
+
+                <!-- Social & Hours -->
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">📘</a>
+                    </div>
+                    <p class="hours">
+                        <strong>Hours:</strong><br>
+                        Mon - Sat: 8am - 7pm<br>
+                        Sun: 9am - 5pm
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2024 Tiffany's Cake & Pastries. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

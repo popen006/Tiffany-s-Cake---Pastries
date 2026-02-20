@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiffany's Cake & Pastries - Gallery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">🍰</div>
+                <div>
+                    <h1 class="logo-text">Tiffany's</h1>
+                    <p class="logo-subtitle">Cake & Pastries</p>
+                </div>
+            </div>
+
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="menu.html" class="nav-link">Menu</a>
+                <a href="gallery.html" class="nav-link active">Gallery</a>
+                <a href="testimonials.html" class="nav-link">Testimonials</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link">Contact Us</a>
+                <a href="custom-order.html" class="nav-link custom-order-btn">Custom Order</a>
+            </div>
+
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <!-- Header -->
+            <div class="section-header">
+                <p class="section-badge">Our Sweet Creations</p>
+                <h1 class="section-title">Gallery</h1>
+                <p class="section-description">
+                    Browse through our collection of custom cakes, pastries, and special event creations.
+                    Get inspired for your next celebration!
+                </p>
+            </div>
+
+            <!-- Category Filters -->
+            <div class="category-filters">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="cakes">Cakes</button>
+                <button class="filter-btn" data-category="cupcakes">Cupcakes</button>
+                <button class="filter-btn" data-category="pastries">Pastries</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" id="gallery-grid">
+                <div class="gallery-item large" data-category="cakes">
+                    <img src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?w=600" alt="Elegant Wedding Cake">
+                    <div class="gallery-overlay">
+                        <h3>Elegant Wedding Cake</h3>
+                        <p>Three-tier white wedding cake</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="cakes">
+                    <img src="https://images.unsplash.com/photo-1558636508-e0db3814bd1d?w=600" alt="Birthday Celebration">
+                    <div class="gallery-overlay">
+                        <h3>Birthday Celebration</h3>
+                        <p>Colorful birthday cake</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="cakes">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="Chocolate Masterpiece">
+                    <div class="gallery-overlay">
+                        <h3>Chocolate Masterpiece</h3>
+                        <p>Rich chocolate cake</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="cupcakes">
+                    <img src="https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7?w=600" alt="Rose Cupcakes">
+                    <div class="gallery-overlay">
+                        <h3>Rose Cupcakes</h3>
+                        <p>Pink rose buttercream cupcakes</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="pastries">
+                    <img src="https://images.unsplash.com/photo-1569864358642-9d1684040f43?w=600" alt="Pastel Macarons">
+                    <div class="gallery-overlay">
+                        <h3>Pastel Macarons</h3>
+                        <p>Assorted French macarons</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="pastries">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt="Fresh Croissants">
+                    <div class="gallery-overlay">
+                        <h3>Fresh Croissants</h3>
+                        <p>Golden butter croissants</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=600" alt="Wedding Setup">
+                    <div class="gallery-overlay">
+                        <h3>Wedding Setup</h3>
+                        <p>Elegant wedding dessert table</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="cakes">
+                    <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600" alt="Strawberry Cake">
+                    <div class="gallery-overlay">
+                        <h3>Strawberry Cake</h3>
+                        <p>Fresh strawberry decorated cake</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="cookies">
+                    <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600" alt="Cookie Collection">
+                    <div class="gallery-overlay">
+                        <h3>Cookie Collection</h3>
+                        <p>Assorted homemade cookies</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="cupcakes">
+                    <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=600" alt="Cupcake Tower">
+                    <div class="gallery-overlay">
+                        <h3>Cupcake Tower</h3>
+                        <p>Elegant cupcake display</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="pastries">
+                    <img src="https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?w=600" alt="Berry Tart">
+                    <div class="gallery-overlay">
+                        <h3>Berry Tart</h3>
+                        <p>Fresh berry tart</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=600" alt="Party Setup">
+                    <div class="gallery-overlay">
+                        <h3>Party Setup</h3>
+                        <p>Birthday party dessert display</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close">&times;</span>
+            <img id="lightbox-image" src="" alt="">
+            <div class="lightbox-info">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-description"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Brand -->
+                <div class="footer-brand">
+                    <div class="logo-icon">🍰</div>
+                    <div>
+                        <h3>Tiffany's</h3>
+                        <p>Cake & Pastries</p>
+                    </div>
+                    <p class="brand-description">
+                        Crafting sweet memories with love and passion. Every creation is made with the finest ingredients.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><span>📞</span> +1 (555) 123-4567</li>
+                        <li><span>✉️</span> hello@tiffanyscakes.com</li>
+                        <li><span>📍</span> Purok 2, Elisa St. Brgy.6 Diego Liñan, Daet, 4600 Camarines Norte</li>
+                    </ul>
+                </div>
+
+                <!-- Social & Hours -->
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">📘</a>
+                    </div>
+                    <p class="hours">
+                        <strong>Hours:</strong><br>
+                        Mon - Sat: 8am - 7pm<br>
+                        Sun: 9am - 5pm
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2024 Tiffany's Cake & Pastries. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

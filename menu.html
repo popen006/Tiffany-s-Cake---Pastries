@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiffany's Cake & Pastries - Menu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">🍰</div>
+                <div>
+                    <h1 class="logo-text">Tiffany's</h1>
+                    <p class="logo-subtitle">Cake & Pastries</p>
+                </div>
+            </div>
+
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="menu.html" class="nav-link active">Menu</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="testimonials.html" class="nav-link">Testimonials</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link">Contact Us</a>
+                <a href="custom-order.html" class="nav-link custom-order-btn">Custom Order</a>
+            </div>
+
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Section -->
+    <section class="menu-section">
+        <div class="container">
+            <!-- Header -->
+            <div class="section-header">
+                <p class="section-badge">Our Delicious Selection</p>
+                <h1 class="section-title">Menu</h1>
+                <p class="section-description">
+                    Discover our handcrafted selection of cakes, pastries, and sweet treats.
+                    Each item is made fresh daily with love and the finest ingredients.
+                </p>
+            </div>
+
+            <!-- Category Filters -->
+            <div class="category-filters">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="cakes">Cakes</button>
+                <button class="filter-btn" data-category="cupcakes">Cupcakes</button>
+                <button class="filter-btn" data-category="pastries">Pastries</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="products-grid">
+                <!-- Cakes -->
+                <div class="product-card" data-category="cakes">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400" alt="Strawberry Dream">
+                        <div class="product-overlay"></div>
+                        <div class="product-category-tag">cakes</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Strawberry Dream</h3>
+                        <p class="product-description">Light and fluffy vanilla sponge with buttercream</p>
+                        <div class="product-footer">
+                            <span class="product-price">₱85.00</span>
+                            <span class="product-unit">per cake</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cakes">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400" alt="Chocolate Fudge Cake">
+                        <div class="product-overlay"></div>
+                        <div class="product-category-tag">cakes</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Chocolate Fudge Cake</h3>
+                        <p class="product-description">Rich chocolate layers with ganache</p>
+                        <div class="product-footer">
+                            <span class="product-price">₱75.00</span>
+                            <span class="product-unit">per cake</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cakes">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1616541823729-00fe0aacd32c?w=400" alt="Red Velvet Delight">
+                        <div class="product-overlay"></div>
+                        <div class="product-category-tag">cakes</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Red Velvet Delight</h3>
+                        <p class="product-description">Classic red velvet with cream cheese</p>
+                        <div class="product-footer">
+                            <span class="product-price">₱80.00</span>
+                            <span class="product-unit">per cake</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cakes">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=400" alt="Vanilla Bean Cake">
+                        <div class="product-overlay"></div>
+                        <div class="product-category-tag">cakes</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Vanilla Bean Cake</h3>
+                        <p class="product-description">Classic vanilla with fresh vanilla beans</p>
+                        <div class="product-footer">
+                            <span class="product-price">₱70.00</span>
+                            <span class="product-unit">per cake</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cupcakes -->
+                <div class="product-card" data-category="cupcakes">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7?w=400" alt="Vanilla Rose Cupcakes">
+                        <div class="product-overlay"></div>
+                        <div class="product-category-tag">cupcakes</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Vanilla Rose Cupcakes</h3>
+                        <p class="product-description">Vanilla cupcakes with rose buttercream</p>
+                        <div class="product-footer">
+                            <span class="product-price">₱4.50</span>
+                            <span class="product-unit">each</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cupcakes">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1599785209707-a456fc1337bb?w=400" alt="Chocolate Cupcakes">
+                        <div class="product-overlay"></div>
+                        <div class="product-category-tag">cupcakes</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Chocolate Cupcakes</h3>
+                        <p class="product-description">Double chocolate with chocolate frosting</p>
+                        <div class="product-footer">
+                            <span class="product-price">₱4.00</span>
+                            <span class="product-unit">each</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pastries -->
+                <div class="product-card" data-category="pastries">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1569864358642-9d1684040f43?w=400" alt="French Macarons">
+                        <div class="product-overlay"></div>
+                        <div class="product-category-tag">pastries</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">French Macarons</h3>
+                        <p class="product-description">Assorted flavors of French macarons</p>
+                        <div class="product-footer">
+                            <span class="product-price">₱3.00</span>
+                            <span class="product-unit">each</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pastries">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400" alt="Croissants">
+                        <div class="product-overlay"></div>
+                        <div class="product-category-tag">pastries</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Croissants</h3>
+                        <p class="product-description">Buttery, flaky French croissants</p>
+                        <div class="product-footer">
+                            <span class="product-price">₱4.50</span>
+                            <span class="product-unit">each</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cookies -->
+                <div class="product-card" data-category="cookies">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400" alt="Butter Cookies">
+                        <div class="product-overlay"></div>
+                        <div class="product-category-tag">cookies</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Butter Cookies</h3>
+                        <p class="product-description">Classic butter cookies</p>
+                        <div class="product-footer">
+                            <span class="product-price">₱2.50</span>
+                            <span class="product-unit">each</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cookies">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400" alt="Chocolate Chip Cookies">
+                        <div class="product-overlay"></div>
+                        <div class="product-category-tag">cookies</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Chocolate Chip Cookies</h3>
+                        <p class="product-description">Chunky chocolate chip cookies</p>
+                        <div class="product-footer">
+                            <span class="product-price">₱3.00</span>
+                            <span class="product-unit">each</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Note -->
+            <div class="menu-note">
+                <p>
+                    <strong>Looking for something custom?</strong>
+                    <br>
+                    We'd love to create a special order just for you!
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Brand -->
+                <div class="footer-brand">
+                    <div class="logo-icon">🍰</div>
+                    <div>
+                        <h3>Tiffany's</h3>
+                        <p>Cake & Pastries</p>
+                    </div>
+                    <p class="brand-description">
+                        Crafting sweet memories with love and passion. Every creation is made with the finest ingredients.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><span>📞</span> +1 (555) 123-4567</li>
+                        <li><span>✉️</span> hello@tiffanyscakes.com</li>
+                        <li><span>📍</span> Purok 2, Elisa St. Brgy.6 Diego Liñan, Daet, 4600 Camarines Norte</li>
+                    </ul>
+                </div>
+
+                <!-- Social & Hours -->
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">📘</a>
+                    </div>
+                    <p class="hours">
+                        <strong>Hours:</strong><br>
+                        Mon - Sat: 8am - 7pm<br>
+                        Sun: 9am - 5pm
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2024 Tiffany's Cake & Pastries. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
